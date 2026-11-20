@@ -1,6 +1,6 @@
 # Wishfolk Privacy Policy
 
-_Last updated: October 31, 2026_
+_Last updated: November 20, 2026_
 
 Wishfolk is a wishlist and gift-planning app for families and friends. This policy explains what the app does with your information. The short version: your lists live on your device and in your own iCloud account, and we never see them.
 
@@ -27,6 +27,10 @@ You can take a picture or choose photos to read a gift list or product, or to ad
 ## Links you paste
 
 When you paste or share a link to a product, Wishfolk loads that web page directly from your device to fill in the name, price, and picture. The page's own website receives that request, as it would if you opened the link in Safari. Nothing is sent to us.
+
+## Price tracking
+
+If you turn on price tracking for a saved gift link, Wishfolk periodically requests that product page from your device. The retailer receives these requests, which use the saved link without your retailer sign-in cookies. Observed prices and alert preferences are stored with your private Wishfolk data and can sync through your iCloud account. To stop periodic requests for an item, turn off Track this price in its tracking settings and save.
 
 ## Apple Intelligence
 
